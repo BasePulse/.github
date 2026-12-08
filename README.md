@@ -1,17 +1,17 @@
 # .github
 
-Standaardbestanden voor alle repositories in de GitHub-organisatie van Rebrave/BasePulse.
+Default files for all repositories in the Rebrave/BasePulse GitHub organization.
 
-## Wat staat hier
+## Contents
 
-| Bestand | Doel |
+| File | Purpose |
 | --- | --- |
-| [`SECURITY.md`](SECURITY.md) | Beveiligingsbeleid in het Nederlands en Engels. Meldingen gaan naar security@rebrave.nl. GitHub toont dit bestand in elke repository zonder eigen `SECURITY.md`. |
-| [`.github/CODEOWNERS`](.github/CODEOWNERS) | Maakt `@basepulse/engineering` eigenaar van deze repository. |
-| [`.github/workflows/codeowners-check.yml`](.github/workflows/codeowners-check.yml) | Zet een waarschuwing op een pull request als `CODEOWNERS` ontbreekt. De check slaagt altijd. Hij draait in alle repositories via een ruleset op organisatieniveau. |
+| [`SECURITY.md`](SECURITY.md) | Security policy in Dutch and English. Reports go to security@rebrave.nl. GitHub shows this file in every repository that has no `SECURITY.md` of its own. |
+| [`.github/CODEOWNERS`](.github/CODEOWNERS) | Makes `@basepulse/engineering` the owner of this repository. |
+| [`.github/workflows/codeowners-check.yml`](.github/workflows/codeowners-check.yml) | Adds a warning to a pull request when `CODEOWNERS` is missing. The check always passes. It runs in every repository through an organization ruleset. |
 
-## Goed om te weten
+## Good to know
 
-- GitHub leest `CODEOWNERS` alleen uit de repository zelf. Elke repository heeft dus een eigen `.github/CODEOWNERS` nodig met `* @basepulse/engineering`.
-- Wijzigingen aan `SECURITY.md` gelden meteen voor alle repositories die geen eigen versie hebben.
-- Deze repository moet publiek blijven, anders gebruikt GitHub de standaardbestanden niet.
+- GitHub reads `CODEOWNERS` only from the repository itself. Every repository therefore needs its own `.github/CODEOWNERS` with `* @basepulse/engineering`.
+- Changes to `SECURITY.md` apply immediately to every repository without its own version.
+- This repository must stay public for GitHub to use its default files.
