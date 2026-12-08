@@ -1,0 +1,16 @@
+# Run in every repo through an org ruleset ("Require workflows to pass").
+# Only warns: the job always succeeds, so it never blocks a merge.
+name: codeowners-check
+on: [pull_request, merge_group]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for f in .github/CODEOWNERS CODEOWNERS docs/CODEOWNERS; do
+            [ -f "$f" ] && { echo "CODEOWNERS found: $f"; exit 0; }
+          done
+          echo "::warning title=CODEOWNERS missing::Add .github/CODEOWNERS with: * @basepulse/engineering"
